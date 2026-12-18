@@ -6,6 +6,13 @@ Birdora is a browser-based bird discovery and eBird hotspot research application
 It uses the eBird API to retrieve bird observation data and transform it into useful species summaries and observation reports.
 
 ---
+
+🌐 View Birdora Live
+
+Try Birdora directly in your browser. Explore eBird hotspots, discover species, investigate historical observations and analyse seasonal patterns.
+
+No installation required!
+---
 ## 🚀 Download Birdora V1.0.0
 
 Ready to explore bird species and eBird hotspots?
@@ -23,7 +30,6 @@ Birdora is a standalone browser-based application. No installation or backend se
 
 For source code, documentation and previous releases, visit the [Birdora GitHub repository](https://github.com/svatsal/birdora).
 
-View the site in action at - https://birdora.netlify.app/
 ---
 ## Features
 
