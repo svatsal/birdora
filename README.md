@@ -7,7 +7,7 @@ It uses the eBird API to retrieve bird observation data and transform it into us
 
 ---
 
-🌐 View Birdora Live
+🌐 [View Birdora Live](https://birdora.netlify.app/)
 
 Try Birdora directly in your browser. Explore eBird hotspots, discover species, investigate historical observations and analyse seasonal patterns.
 
